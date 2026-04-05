@@ -1,0 +1,63 @@
+.weather-page{
+min-height:100vh;
+background:linear-gradient(to top,#42b65f,#7cb8d4);
+display:flex;
+flex-direction:column;
+align-items:center;
+padding-top:40px;
+}
+
+.search input{
+padding:10px;
+border-radius:20px;
+border:none;
+margin:5px;
+}
+
+.search button{
+padding:10px 20px;
+border:none;
+background:#00c853;
+color:rgb(235, 229, 229);
+border-radius:20px;
+}
+
+.weather-box{
+margin-top:30px;
+backdrop-filter:blur(10px);
+background:rgba(255,255,255,0.3);
+padding:15px;
+border-radius:20px;
+width:700px;
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+}
+
+.chart{
+margin-top:20px;
+}
+
+.days{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+.day-card{
+background:white;
+padding:10px;
+border-radius:10px;
+width:80px;
+text-align:center;
+}
+
+.crop-box{
+margin-top:20px;
+background:rgba(255,255,255,0.4);
+padding:15px;
+border-radius:15px;
+text-align:center;
+}

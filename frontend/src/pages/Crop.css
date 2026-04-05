@@ -1,0 +1,47 @@
+.crop-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f4f3;
+}
+
+.crop-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.crop-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.crop-card button {
+  width: 100%;
+  padding: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.crop-card button:hover {
+  background: #45a049;
+}
+
+.crop-results {
+  margin-top: 15px;
+}
+
+.crop-item {
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+}

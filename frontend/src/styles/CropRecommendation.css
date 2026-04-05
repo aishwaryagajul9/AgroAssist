@@ -1,0 +1,66 @@
+.crop-card {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #f0fff0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.crop-card h2 {
+  text-align: center;
+  color: #2e8b57;
+  margin-bottom: 20px;
+}
+
+.crop-form .form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.crop-form label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.crop-form input, .crop-form select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #2e8b57;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #276c46;
+}
+
+.recommendation-result {
+  margin-top: 25px;
+  background-color: #e6ffe6;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.recommendation-result ul {
+  padding-left: 20px;
+}
+
+.recommendation-result p {
+  margin-top: 10px;
+  font-style: italic;
+  color: #555;
+}

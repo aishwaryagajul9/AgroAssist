@@ -1,0 +1,19 @@
+.page-container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+.page-title{
+font-size:32px;
+color:#1f7a4c;
+margin-bottom:20px;
+text-align:center;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
